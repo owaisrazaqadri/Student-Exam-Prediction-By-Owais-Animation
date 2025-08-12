@@ -1,0 +1,5 @@
+Model,Accuracy,Tuned
+Random Forest,0.9255,False
+XGBoost,0.949,False
+Tuned Random Forest,0.949,True
+Tuned XGBoost,0.949,True
